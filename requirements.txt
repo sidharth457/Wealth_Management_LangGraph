@@ -1,0 +1,23 @@
+# Core LangGraph and LangChain dependencies
+langgraph==0.2.16
+langchain==0.2.16
+langchain-google-genai==1.0.10
+langchain-core==0.2.38
+
+# Data manipulation and processing
+pandas==2.2.2
+numpy>=1.26.0,<2.0.0  # Pinned to be compatible with langchain
+
+# Environment and configuration
+python-dotenv==1.0.1
+packaging>=23.2,<24.0  # Compatible with both streamlit and langchain-core
+
+# Web application
+streamlit==1.32.2
+
+# Dependencies to resolve conflicts
+pillow>=11.0.0
+protobuf~=5.29.3
+
+# Additional utilities
+typing-extensions==4.12.2
